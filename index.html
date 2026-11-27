@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WH-001 · Customer Loyalty &amp; Rewards Mobile Ecosystem · AIHUBZ L.L.C</title>
-  <meta name="description" content="WH-001 Live Reference Architecture: iOS/Android Consumer App with Offline HMAC-SHA256 Pass, Sub-100ms Merchant Counter POS, and ACID Double-Entry Points Engine by AIHUBZ L.L.C (Dubai, UAE)." />
+  <title>WH-001 · Customer Loyalty &amp; Rewards Mobile Ecosystem · BERWAQA Gaming Development Services - L.L.C.</title>
+  <meta name="description" content="WH-001 Live Reference Architecture: iOS/Android Consumer App with Offline HMAC-SHA256 Pass, Sub-100ms Merchant Counter POS, and ACID Double-Entry Points Engine by BERWAQA (Abu Dhabi, UAE)." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23121316'/%3E%3Cpath d='M16 34L28 46L48 20' stroke='%2315803D' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='48' cy='44' r='6' fill='%23D97706'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1463,7 +1463,7 @@
           <div class="brand-titles">
             <div class="arch-badge">
               <span class="pulse-dot"></span>
-              <span>WH-001 Live Reference Architecture · iOS/Android + POS + ACID Ledger · AIHUBZ L.L.C (Dubai, UAE)</span>
+              <span>WH-001 Live Reference Architecture · iOS/Android + POS + ACID Ledger · BERWAQA (Abu Dhabi, UAE)</span>
             </div>
             <h1 class="app-headline">Customer Loyalty &amp; Rewards Mobile Ecosystem</h1>
           </div>
@@ -1546,7 +1546,7 @@
             <!-- Rich Push Notification Simulator Toast -->
             <div class="push-toast" id="pushToast" role="status" aria-live="polite">
               <div class="push-toast-top">
-                <span id="pushAppSource">AIHUBZ REWARDS · GEO-BEACON</span>
+                <span id="pushAppSource">BERWAQA REWARDS · GEO-BEACON</span>
                 <button type="button" style="color:#9CA3AF;font-size:11px;" onclick="hidePushToast()">Dismiss</button>
               </div>
               <div class="push-toast-title" id="pushTitle">Dubai Mall Flagship · 2.0x Geo-Drop Live</div>
@@ -2114,7 +2114,7 @@
 
   <footer class="studio-footer">
     <div>
-      <strong>WH-001: Customer Loyalty &amp; Rewards Mobile Ecosystem</strong> · Engineered by <strong>AIHUBZ L.L.C (Dubai, UAE)</strong>
+      <strong>WH-001: Customer Loyalty &amp; Rewards Mobile Ecosystem</strong> · Engineered by <strong>BERWAQA (Abu Dhabi, UAE)</strong>
     </div>
     <div style="font-family:var(--font-mono);font-size:11px;">
       Zero-Login Interactive Reference Build · iOS/Android + Sub-100ms POS + ACID Ledger
@@ -2123,10 +2123,10 @@
 
   <script>
     // =========================================================================
-    // WH-001 CRYPTOGRAPHIC LOYALTY ENGINE & STATE STORE (AIHUBZ L.L.C)
+    // WH-001 CRYPTOGRAPHIC LOYALTY ENGINE & STATE STORE (BERWAQA Gaming Development Services - L.L.C.)
     // =========================================================================
 
-    const ENCLAVE_SECRET_ASCII = 'AIHUBZ-WH001-UAE-ENCLAVE-KEY-2026-DXB-99481';
+    const ENCLAVE_SECRET_ASCII = 'BERWAQA-WH001-UAE-ENCLAVE-KEY-2026-DXB-99481';
     const AED_PER_POINT = 0.025;
 
     const UAE_STORES = {
@@ -2189,7 +2189,7 @@ info:
   title: WH-001 Loyalty & ACID Points Core API
   version: 2.4.0
   contact:
-    name: AIHUBZ L.L.C Engineering (Dubai, UAE)
+    name: BERWAQA Gaming Development Services - L.L.C. Engineering (Dubai, UAE)
 paths:
   /v1/pos/checkout/verify-pass:
     post:
@@ -2246,7 +2246,7 @@ type LedgerInvariantProof {
       jwt: `// 1. STAFF POS RBAC JWT CLAIMS (RS256 / EdDSA, 15m TTL + Refresh Rotation)
 {
   "sub": "staff_dxb01_442",
-  "iss": "https://auth.aihubz-loyalty.ae",
+  "iss": "https://auth.BERWAQA-loyalty.ae",
   "role": "STORE_MANAGER", // CASHIER | BRANCH_SUPERVISOR | STORE_MANAGER | SUPER_ADMIN
   "branch_scope": ["DXB-01", "DXB-02"],
   "permissions": ["pos:scan", "pos:void", "pos:manual_adjust"],
@@ -2992,7 +2992,7 @@ type LedgerInvariantProof {
 
     function triggerPushToast() {
       const store = UAE_STORES[state.selectedStore];
-      showCustomPush('AIHUBZ REWARDS · GEO-BEACON', store.pushTitle, store.pushBody);
+      showCustomPush('BERWAQA REWARDS · GEO-BEACON', store.pushTitle, store.pushBody);
     }
 
     function showCustomPush(source, title, body) {

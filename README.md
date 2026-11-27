@@ -1,6 +1,6 @@
 # WH-001 · Customer Loyalty & Rewards Mobile Ecosystem
 
-**Live Interactive Reference Architecture by AIHUBZ L.L.C (Dubai, UAE)**
+**Live Interactive Reference Architecture by BERWAQA (Abu Dhabi, UAE)**
 
 - **Live Demo:** https://wenizmohamed.github.io/wh001-loyalty-ecosystem/
 - **Tender Reference:** Wise Hustlers `WH-001` (Customer Loyalty & Rewards Mobile Ecosystem)
